@@ -1,0 +1,26 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Data (large files)
+data/
+*.rds
+
+# Results
+results/
+results_*/
+
+# Figures (optional: keep or ignore depending on submission)
+# figures/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# RStudio
+*.Rproj
